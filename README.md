@@ -1,4 +1,4 @@
-## Hi there 👋 I’m Senluo Chen, a Software Engineer based in Paris
+## Hi👋 I’m Senluo Chen, a Software Engineer based in Paris
 
 I enjoy building software that solves real-world problems, especially when it involves AI and system design. I’m continuously exploring the AI space and learning how these technologies can be applied in practical products.
 
