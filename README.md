@@ -6,7 +6,7 @@ Most of my work is full-stack, centered around JavaScript / TypeScript, with AWS
 
 ---
 
-## 🧠 Tech I Use the most
+## Tech I Use the most
 
 - React, TypeScript  
 - Python  
@@ -17,7 +17,7 @@ Most of my work is full-stack, centered around JavaScript / TypeScript, with AWS
 
 ---
 
-## 🔨 What I’m Working On : 
+## What I’m Working On : 
 
 ---
 
@@ -32,7 +32,7 @@ The system works across languages and maps those inputs to relevant movie sugges
 
 ---
 
-### ActPilot - AI Compliance Platform (EU AI Act)
+### ActPilot - AI Compliance Platform 
 
 ActPilot is a small **RegTech MVP** aimed at helping startups and SMEs understand where their AI systems stand under the EU AI Act.
 
